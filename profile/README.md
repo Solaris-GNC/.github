@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td style="vertical-align: middle;">
-      <img width="250" height="250" alt="Solaris_Insignia_ConFondo-01" src="https://github.com/user-attachments/assets/1688a06b-dd12-4731-8757-54704afddf7f" />
+      <img width="300" height="300" alt="Solaris_Insignia_ConFondo-01" src="https://github.com/user-attachments/assets/1688a06b-dd12-4731-8757-54704afddf7f" />
     </td>
     <td style="vertical-align: middle; padding-left: 16px;">
       <b>Solaris</b> is a student rocketry project at the <b>University of Vigo</b>, focused on designing, building, and flying experimental rockets.<br><br>
